@@ -35,3 +35,33 @@
         <li><span>Årsservice</span><span>595 kr</span></li>
       </ul>
     </section>
+     <section id="boka">
+      <h2>Boka</h2>
+      <form id="bokning">
+        <label for="namn">Namn</label>
+        <input id="namn" name="namn" required pattern=".*\S.*">
+
+        <label for="epost">E-post</label>
+        <input id="epost" name="epost" type="email" required>
+
+        <label for="tjanst">Tjänst</label>
+        <select id="tjanst" name="tjanst" required>
+          <option value="">Välj tjänst</option>
+          <option>Punktering</option>
+          <option>Bromsjustering</option>
+          <option>Årsservice</option>
+        </select>
+
+        <label for="meddelande">Meddelande (valfritt)</label>
+        <textarea id="meddelande" name="meddelande" rows="4"></textarea>
+
+        <button class="knapp">Skicka förfrågan</button>
+        <p id="svar" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>Fiktivt företag, skoluppgift.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
