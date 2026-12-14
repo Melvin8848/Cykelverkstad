@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font: 1.05rem/1.6 "Trebuchet MS", sans-serif; color: #14303a; background: #f7fafb; }
+
+header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding: 1rem; background: #14303a; color: white; }
+nav { display: flex; gap: 1rem; }
+nav a { color: white; }
+
+.hero { padding: 3rem 1rem; background: #f5d21f; }
+h1 { margin: 0 0 1.5rem; max-width: 16ch; font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.1; }
+h2 { margin: 0 0 1rem; }
+
+section, footer { max-width: 60rem; margin: auto; padding: 2rem 1rem; }
+section p { margin-top: 0; }
+
+ul { list-style: none; margin: 0; padding: 0; }
+li { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0; border-bottom: 2px dotted #14303a; }
+
+label { display: block; margin-top: 1rem; }
+input, select, textarea { width: 100%; padding: .6rem; font: inherit; }
+.knapp { display: inline-block; margin-top: 1rem; padding: .7rem 1.2rem; border: 0; border-radius: 6px; background: #14303a; color: white; font: inherit; text-decoration: none; cursor: pointer; }
+:focus-visible { outline: 3px solid #0a7fd1; outline-offset: 2px; }
+
+@media (min-width: 700px) {
+  section { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; }
+}
